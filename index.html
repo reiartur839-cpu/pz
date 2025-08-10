@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>PK e Filhos — Infoprodutos</title>
+    <meta name="description" content="PK e Filhos — Loja de infoprodutos digitais. E-books, cursos e templates para acelerar seus resultados." />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root { --brand:#0d6efd; --brand-dark:#0b5ed7; }
+      *{ box-sizing:border-box; }
+      body{ font-family:'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+      .navbar{ box-shadow:0 2px 14px rgba(0,0,0,0.06); }
+      .hero{ padding:96px 0 40px; background:linear-gradient(180deg,#0e1424,#0b0f19 80%); color:#eef1f7; }
+      .hero .lead{ opacity:.85; }
+      .badge-soft{ background:rgba(13,110,253,.12); color:#bcd6ff; border:1px solid rgba(13,110,253,.25); }
+      .product-card{ background:#fff; border-radius:14px; box-shadow:0 8px 28px rgba(0,0,0,.06); overflow:hidden; display:flex; flex-direction:column; }
+      .product-card .thumb{ height:170px; background:#f2f5fb; display:grid; place-items:center; }
+      .product-card .thumb i{ font-size:42px; color:#3a4b7a; opacity:.9; }
+      .product-card .body{ padding:16px; display:flex; flex-direction:column; gap:8px; }
+      .price{ font-weight:700; color:#0b5ed7; }
+      .footer{ background:#0b0f19; color:#d6d9e0; padding:18px 0; }
+      .advantages .icon{ width:48px; height:48px; border-radius:12px; display:grid; place-items:center; background:rgba(13,110,253,.12); color:#0d6efd; }
+      .faq .accordion-button{ font-weight:600; }
+      .whatsapp{ background:#25D366; border-color:#25D366; }
+      .whatsapp:hover{ background:#1db257; border-color:#1db257; }
+    </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><i class="fa-solid fa-store me-2 text-primary"></i>PK e Filhos</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#produtos">Produtos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#beneficios">Benefícios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+            <li class="nav-item"><a class="btn btn-primary ms-lg-2" href="#produtos"><i class="fa-solid fa-cart-shopping me-2"></i>Comprar</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-7">
+            <span class="badge badge-soft mb-3">Infoprodutos Digitais</span>
+            <h1 class="display-5 fw-bold mb-3">Aprenda mais, avance mais com a PK e Filhos</h1>
+            <p class="lead mb-4">E-books, cursos e templates prontos para acelerar os seus resultados — conteúdo prático, direto ao ponto e acessível de qualquer lugar.</p>
+            <div class="d-flex gap-2">
+              <a href="#produtos" class="btn btn-primary btn-lg"><i class="fa-solid fa-bolt me-2"></i>Ver Produtos</a>
+              <a href="#beneficios" class="btn btn-outline-light btn-lg"><i class="fa-solid fa-gift me-2"></i>Vantagens</a>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="bg-white rounded-4 p-3 shadow-sm">
+              <div class="ratio ratio-16x9 rounded-3 overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1400&auto=format&fit=crop" alt="Infoprodutos" />
+              </div>
+              <div class="small text-muted mt-2">Conteúdo digital para transformar conhecimento em resultados.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section id="produtos" class="py-5">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="fw-bold">Produtos em Destaque</h2>
+          <p class="text-muted">Escolha, pague e receba imediatamente no seu email ou WhatsApp.</p>
+        </div>
+        <div class="row g-4">
+          <!-- Produto 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-book"></i></div>
+              <div class="body">
+                <h5 class="mb-1">E-book: Estratégias de Vendas Online</h5>
+                <div class="text-muted small">Guia prático com modelos e checklists.</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">9.900 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+comprar:+E-book:+Estratégias+de+Vendas+Online"><i class="fa-brands fa-whatsapp me-1"></i>Comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Produto 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-video"></i></div>
+              <div class="body">
+                <h5 class="mb-1">Mini-curso: Marketing no Instagram</h5>
+                <div class="text-muted small">Aulas curtas + exemplos práticos.</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">14.900 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+comprar:+Mini-curso:+Marketing+no+Instagram"><i class="fa-brands fa-whatsapp me-1"></i>Comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Produto 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-file-lines"></i></div>
+              <div class="body">
+                <h5 class="mb-1">Templates: Propostas e Orçamentos</h5>
+                <div class="text-muted small">Modelos editáveis (Word/Excel).</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">7.500 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+comprar:+Templates:+Propostas+e+Orçamentos"><i class="fa-brands fa-whatsapp me-1"></i>Comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Produto 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-chalkboard-user"></i></div>
+              <div class="body">
+                <h5 class="mb-1">Aula: Planeamento de Conteúdo</h5>
+                <div class="text-muted small">Calendário + ferramentas recomendadas.</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">8.900 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+comprar:+Aula:+Planeamento+de+Conteúdo"><i class="fa-brands fa-whatsapp me-1"></i>Comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Produto 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-sheet-plastic"></i></div>
+              <div class="body">
+                <h5 class="mb-1">Pack: Planilhas Financeiras</h5>
+                <div class="text-muted small">Fluxo de caixa, DRE e metas.</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">12.900 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+comprar:+Pack:+Planilhas+Financeiras"><i class="fa-brands fa-whatsapp me-1"></i>Comprar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Produto 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="product-card h-100">
+              <div class="thumb"><i class="fa-solid fa-rocket"></i></div>
+              <div class="body">
+                <h5 class="mb-1">Mentoria 1:1 (1 hora)</h5>
+                <div class="text-muted small">Sessão personalizada por videochamada.</div>
+                <div class="d-flex align-items-center justify-content-between mt-2">
+                  <span class="price">24.900 AOA</span>
+                  <a class="btn btn-sm whatsapp" target="_blank" href="https://wa.me/244900000000?text=Quero+agendar:+Mentoria+1:1+(1+hora)"><i class="fa-brands fa-whatsapp me-1"></i>Agendar</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagamento" class="py-5 bg-light">
+      <div class="container">
+        <div class="row g-4 align-items-stretch">
+          <div class="col-lg-6">
+            <div class="bg-white rounded-3 p-4 shadow-sm h-100">
+              <h3 class="fw-bold mb-2"><i class="fa-solid fa-credit-card me-2 text-primary"></i>Formas de Pagamento</h3>
+              <p class="text-muted mb-4">Escolha a melhor opção e envie o comprovativo pelo WhatsApp para liberação imediata do acesso.</p>
+              <div class="d-flex justify-content-between align-items-center border rounded-3 p-3 mb-3">
+                <div>
+                  <div class="fw-semibold">Express</div>
+                  <div class="small text-muted">+244 930 313 112</div>
+                </div>
+                <button class="btn btn-outline-primary btn-sm" data-copy="930313112"><i class="fa-regular fa-copy me-1"></i>Copiar</button>
+              </div>
+              <div class="d-flex justify-content-between align-items-center border rounded-3 p-3">
+                <div>
+                  <div class="fw-semibold">IBAN (Transferência — BAI)</div>
+                  <div class="small text-muted">AO06 0040 0000 5739 5826 1010 4</div>
+                  <div class="small">Titular: <strong>Prazeres Eugénio Capinga Cassange</strong></div>
+                </div>
+                <button class="btn btn-outline-primary btn-sm" data-copy="AO06 0040 0000 5739 5826 1010 4"><i class="fa-regular fa-copy me-1"></i>Copiar</button>
+              </div>
+              <div class="small text-muted mt-3">Dica: inclua no comprovativo o <strong>nome do produto</strong> para identificação mais rápida.</div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="bg-white rounded-3 p-4 shadow-sm h-100">
+              <h5 class="fw-semibold mb-3"><i class="fa-solid fa-clipboard-check me-2 text-success"></i>Após o pagamento</h5>
+              <ol class="mb-0 text-muted">
+                <li>Envie o comprovativo no WhatsApp <span class="fw-semibold">+244 930 313 112</span>.</li>
+                <li>Informe o <span class="fw-semibold">nome do produto</span> adquirido.</li>
+                <li>Receba o acesso/link de download imediatamente.</li>
+              </ol>
+              <div class="mt-3">
+                <a class="btn whatsapp" target="_blank" id="btn-comprovativo"><i class="fa-brands fa-whatsapp me-2"></i>Enviar Comprovativo</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="beneficios" class="py-5 bg-light">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-lg-6">
+            <h3 class="fw-bold mb-3">Por que comprar com a PK e Filhos?</h3>
+            <div class="row g-3 advantages">
+              <div class="col-sm-6">
+                <div class="d-flex gap-3 align-items-center p-3 bg-white rounded-3 shadow-sm">
+                  <div class="icon"><i class="fa-solid fa-bolt"></i></div>
+                  <div>
+                    <div class="fw-semibold">Entrega imediata</div>
+                    <div class="text-muted small">Receba no email ou WhatsApp.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex gap-3 align-items-center p-3 bg-white rounded-3 shadow-sm">
+                  <div class="icon"><i class="fa-solid fa-shield"></i></div>
+                  <div>
+                    <div class="fw-semibold">Pagamento seguro</div>
+                    <div class="text-muted small">Comprovante e suporte.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex gap-3 align-items-center p-3 bg-white rounded-3 shadow-sm">
+                  <div class="icon"><i class="fa-solid fa-circle-check"></i></div>
+                  <div>
+                    <div class="fw-semibold">Conteúdo prático</div>
+                    <div class="text-muted small">Aplicação direta no dia a dia.</div>
+                  </div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="d-flex gap-3 align-items-center p-3 bg-white rounded-3 shadow-sm">
+                  <div class="icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+                  <div>
+                    <div class="fw-semibold">Atualizações grátis</div>
+                    <div class="text-muted small">Acesso às novas versões.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 rounded-3 overflow-hidden shadow-sm">
+              <img src="https://images.unsplash.com/photo-1512758017271-d7b84c2113f1?q=80&w=1400&auto=format&fit=crop" alt="Aprendizado" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="py-5 faq">
+      <div class="container">
+        <div class="text-center mb-4"><h2 class="fw-bold">Perguntas Frequentes</h2></div>
+        <div class="row g-4">
+          <div class="col-lg-8 mx-auto">
+            <div class="accordion" id="faqAcc">
+              <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#f1">Como recebo meu produto?</button></h2>
+                <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc"><div class="accordion-body">Após a compra, você recebe imediatamente por email ou WhatsApp o link para download/acesso.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f2">Quais formas de pagamento?</button></h2>
+                <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Aceitamos pagamento por <strong>Express</strong> (nº <strong>930 313 112</strong>) e <strong>transferência bancária</strong> através do <strong>BAI</strong> — IBAN <strong>AO06 0040 0000 5739 5826 1010 4</strong> (Titular: <strong>Prazeres Eugénio Capinga Cassange</strong>). Após o pagamento, envie o comprovativo pelo WhatsApp para confirmação e liberação imediata do acesso.</div></div>
+              </div>
+              <div class="accordion-item">
+                <h2 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#f3">Posso pedir reembolso?</button></h2>
+                <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc"><div class="accordion-body">Sim, até 7 dias após a compra se não ficar satisfeito. Entre em contacto para avaliarmos o caso.</div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="text-center mt-4">
+          <a class="btn whatsapp btn-lg" target="_blank" href="https://wa.me/244900000000?text=Olá,+gostaria+de+tirar+uma+dúvida+sobre+os+infoprodutos+da+PK+e+Filhos"><i class="fa-brands fa-whatsapp me-2"></i>Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container d-flex flex-wrap justify-content-between align-items-center gap-3">
+        <div>
+          <span class="fw-semibold">PK e Filhos</span> — <span id="year"></span>
+        </div>
+        <div class="small">Infoprodutos digitais: e-books, cursos e templates.</div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Personalização central do WhatsApp
+      const whatsappNumber = '244930313112';
+      document.querySelectorAll('a.whatsapp').forEach(function(anchor){
+        const productCard = anchor.closest('.product-card');
+        let message;
+        if (productCard) {
+          const title = (productCard.querySelector('h5')?.textContent || '').trim();
+          const price = (productCard.querySelector('.price')?.textContent || '').trim();
+          message = `Olá, gostaria de comprar: ${title}${price ? ` (preço ${price})` : ''}.`;
+        } else {
+          message = 'Olá, gostaria de tirar uma dúvida sobre os infoprodutos da PK e Filhos.';
+        }
+        const wa = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+        anchor.setAttribute('href', wa);
+      });
+
+      // Mensagem específica para envio de comprovativo
+      (function(){
+        const btn = document.getElementById('btn-comprovativo');
+        if (!btn) return;
+        const msg = 'Olá, segue o comprovativo do pagamento. IBAN: AO06 0040 0000 5739 5826 1010 4 (Titular: Prazeres Eugénio Capinga Cassange) / ou Express: 930 313 112. Produto: [informe aqui].';
+        const wa = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`;
+        btn.setAttribute('href', wa);
+      })();
+
+      // Botões de copiar (Express/IBAN)
+      document.querySelectorAll('[data-copy]')?.forEach(function(btn){
+        btn.addEventListener('click', async function(){
+          try {
+            const text = btn.getAttribute('data-copy') || '';
+            await navigator.clipboard.writeText(text);
+            const original = btn.innerHTML;
+            btn.innerHTML = '<i class="fa-solid fa-check me-1"></i>Copiado!';
+            btn.classList.remove('btn-outline-primary');
+            btn.classList.add('btn-success');
+            setTimeout(()=>{ btn.innerHTML = original; btn.classList.remove('btn-success'); btn.classList.add('btn-outline-primary'); }, 1600);
+          } catch(e){
+            alert('Não foi possível copiar. Por favor, copie manualmente.');
+          }
+        });
+      });
+    </script>
+  </body>
+  </html>
+
